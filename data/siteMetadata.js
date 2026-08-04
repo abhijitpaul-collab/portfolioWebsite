@@ -13,8 +13,8 @@ const siteMetadata = {
   siteLogo: `${process.env.BASE_PATH || ''}/static/images/logo.png`,
   socialBanner: `${process.env.BASE_PATH || ''}/static/images/twitter-card.png`,
   email: 'emailabhijitpaul@gmail.com',
-  // TODO: add your LinkedIn / GitHub / other profile URLs here, e.g.:
-  // linkedin: 'https://www.linkedin.com/in/your-handle',
+  linkedin: 'https://www.linkedin.com/in/abhijitpaul-aem',
+  // TODO: add GitHub / other profile URLs here if you want them in the footer, e.g.:
   // github: 'https://github.com/your-handle',
   locale: 'en-US',
   // set to true if you want a navbar fixed to the top
